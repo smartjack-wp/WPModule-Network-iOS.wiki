@@ -4,7 +4,7 @@
 ## 2.0.1
 
 ### Change
-- WPHttpStatus의 Initializer 및 Instance Method AccessControl 변경되었습니다.<br/>
+- WPHttpStatus의 Initializer 및 Instance Method AccessControl이 변경되었습니다.<br/>
  -> (기존)internal -> (변경)public
 - ErrorDescription .server 케이스의 에러 메세지가 에러코드와 메세지가 붙어 있어 식별에 어려움이 있어 메세지 형식을 변경하였습니다.<br/>
  -> ex) 504servererror -> 504: servererror
